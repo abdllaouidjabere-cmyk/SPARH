@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spark | سبارك - الاشتراكات الرقمية</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo" onclick="showPage('home')">
+        <span class="logo-en">Spark</span>
+        <span class="logo-sep">|</span>
+        <span class="logo-ar">سبارك</span>
+      </a>
+      <nav class="nav">
+        <a href="#" class="nav-link" onclick="showPage('home')">الرئيسية</a>
+        <a href="#products" class="nav-link" onclick="showPage('home')">المنتجات</a>
+      </nav>
+      <button class="cart-btn" onclick="toggleCart()" aria-label="السلة">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="heroSection">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ اشتراكات رقمية أصيلة</div>
+      <h1 class="hero-title">
+        كل ما تحتاجه<br/>
+        <span class="hero-highlight">في مكان واحد</span>
+      </h1>
+      <p class="hero-sub">اشتراكات مميزة، مفاتيح تفعيل، وبطاقات هدايا — تسليم فوري بعد التواصل</p>
+      <a href="#products" class="hero-cta">تصفح المنتجات</a>
+    </div>
+    <div class="hero-float-shapes">
+      <div class="shape s1"></div>
+      <div class="shape s2"></div>
+      <div class="shape s3"></div>
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCTS ===================== -->
+  <section class="products-section" id="products">
+    <div class="section-header">
+      <h2 class="section-title">منتجاتنا</h2>
+      <p class="section-sub">اختر من بين أفضل الاشتراكات والخدمات الرقمية</p>
+    </div>
+    <div class="products-grid" id="productsGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===================== PRODUCT DETAIL PAGE ===================== -->
+  <section class="product-detail-page hidden" id="productDetailPage">
+    <button class="back-btn" onclick="showPage('home')">← رجوع</button>
+    <div class="detail-container" id="detailContainer">
+      <!-- Injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===================== CART SIDEBAR ===================== -->
+  <div class="cart-overlay hidden" id="cartOverlay" onclick="toggleCart()"></div>
+  <aside class="cart-sidebar hidden" id="cartSidebar">
+    <div class="cart-header">
+      <h2>سلة المشتريات 🛒</h2>
+      <button class="close-cart" onclick="toggleCart()">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty">سلتك فارغة!</p>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <!-- Checkout button injected by JS -->
+    </div>
+  </aside>
+
+  <!-- ===================== CHECKOUT MODAL ===================== -->
+  <div class="modal-overlay hidden" id="checkoutOverlay">
+    <div class="modal" id="checkoutModal">
+      <button class="modal-close" onclick="closeCheckout()">✕</button>
+      <h2 class="modal-title">إتمام الطلب</h2>
+      <p class="modal-sub">أدخل بياناتك وسنتواصل معك عبر واتساب</p>
+      <div class="form-group">
+        <label>اسم العميل</label>
+        <input type="text" id="customerName" placeholder="أدخل اسمك الكريم" />
+      </div>
+      <div class="form-group">
+        <label>رقم الجوال</label>
+        <input type="tel" id="customerPhone" placeholder="05xxxxxxxx" />
+      </div>
+      <button class="whatsapp-btn" onclick="sendWhatsApp()">
+        <span class="wa-icon">📲</span> إرسال الطلب عبر واتساب
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-logo">Spark | سبارك</div>
+    <p class="footer-copy">© 2025 سبارك. جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
